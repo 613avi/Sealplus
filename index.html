@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ── Meta Essentials ───────────────────────────────── -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Seal Plus — Premium Video &amp; Audio Downloader for Android</title>
+
+  <meta name="description"
+    content="Seal Plus is a powerful, premium video and audio downloader for Android. Download from 1000+ sites with exclusive gradient dark theme, auto-update, and advanced yt-dlp support. Built by Mahesh Technicals." />
+  <meta name="keywords"
+    content="Seal Plus, Android, video downloader, audio downloader, yt-dlp, Material Design 3, APK, Mahesh Technicals, Sealplus" />
+  <meta name="author" content="Mahesh Technicals" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://maheshtechnicals.github.io/Sealplus/" />
+
+  <!-- ── Open Graph ────────────────────────────────────── -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://maheshtechnicals.github.io/Sealplus/" />
+  <meta property="og:title"       content="Seal Plus — Premium Video &amp; Audio Downloader for Android" />
+  <meta property="og:description" content="Download from 1000+ sites with Seal Plus. Premium glassmorphism UI, auto-update, aria2c support and yt-dlp. Free &amp; open source." />
+  <meta property="og:image"       content="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/icon.png" />
+  <meta property="og:image:alt"   content="Seal Plus app icon" />
+  <meta property="og:site_name"   content="Seal Plus" />
+  <meta property="og:locale"      content="en_US" />
+
+  <!-- ── Twitter Card ───────────────────────────────────── -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:site"        content="@MaheshTechnical" />
+  <meta name="twitter:title"       content="Seal Plus — Premium Video &amp; Audio Downloader" />
+  <meta name="twitter:description" content="Download from 1000+ sites. Premium Android downloader with gradient dark theme &amp; Material Design 3." />
+  <meta name="twitter:image"       content="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/icon.png" />
+
+  <!-- ── Favicon ────────────────────────────────────────── -->
+  <link rel="icon" type="image/png"
+    href="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/icon.png" />
+  <link rel="apple-touch-icon"
+    href="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/icon.png" />
+
+  <!-- ── Fonts ──────────────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- ── Stylesheet ─────────────────────────────────────── -->
+  <link rel="stylesheet" href="site/assets/css/style.css" />
+
+  <!-- ── JSON-LD Structured Data ────────────────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Seal Plus",
+    "operatingSystem": "Android",
+    "applicationCategory": "MultimediaApplication",
+    "description": "A powerful, premium video and audio downloader for Android built on yt-dlp. Features exclusive gradient dark theme, auto-updates, Material Design 3, and supports 1000+ sites.",
+    "url": "https://maheshtechnicals.github.io/Sealplus/",
+    "downloadUrl": "https://github.com/MaheshTechnicals/Sealplus/releases/latest",
+    "screenshot": "https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg",
+    "image": "https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/icon.png",
+    "softwareVersion": "Latest",
+    "author": {
+      "@type": "Person",
+      "name": "Mahesh Technicals",
+      "url": "https://github.com/MaheshTechnicals"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "keywords": "video downloader, audio downloader, yt-dlp, Android, APK, Seal Plus"
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- ── Animated Background ──────────────────────────────── -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-star"></div>
+  </div>
+
+  <!-- ── Toast Container ──────────────────────────────────── -->
+  <div class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-brand" aria-label="Seal Plus home">
+      <img
+        src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/icon.png"
+        alt="Seal Plus app icon"
+        width="38" height="38"
+        loading="eager"
+      />
+      <span>Seal Plus</span>
+    </a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#hero"         class="active">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#screenshots">Screenshots</a></li>
+      <li><a href="#releases">Releases</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="btn-sponsor-nav" data-sponsor-modal aria-label="Support development">
+        ❤️ Sponsor
+      </button>
+      <button class="nav-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════════════ -->
+  <section id="hero" aria-label="Hero section">
+    <div class="hero-inner">
+
+      <!-- Content -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          Actively Maintained &amp; Open Source
+        </div>
+
+        <h1 class="hero-title">
+          The Ultimate<br />
+          <em>Video &amp; Audio</em><br />
+          Downloader
+        </h1>
+
+        <p class="hero-desc">
+          Seal Plus brings premium glassmorphism UI, auto-update system,
+          and lightning-fast downloads to Android. Powered by yt-dlp — your
+          gateway to 1000+ sites.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#releases"
+             class="btn btn-primary"
+             aria-label="Get Seal Plus APK">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Download APK
+          </a>
+          <a href="https://github.com/MaheshTechnicals/Sealplus"
+             class="btn btn-secondary"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="View Seal Plus source on GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            GitHub
+          </a>
+        </div>
+
+        <div class="hero-stats" aria-label="Application statistics">
+          <div class="stat-item">
+            <span class="stat-number" data-counter="1000" data-suffix="+">0+</span>
+            <span class="stat-label">Supported Sites</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-counter="24" data-suffix="+">0+</span>
+            <span class="stat-label">API Level</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-counter="100" data-suffix="%">0%</span>
+            <span class="stat-label">Free &amp; Open Source</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-mockup-wrap">
+          <div class="hero-glow-ring"></div>
+          <img
+            class="hero-app-icon"
+            src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/icon.png"
+            alt="Seal Plus app icon"
+            width="180" height="180"
+            loading="eager"
+          />
+          <div class="hero-float-badge badge-1">🎨 Gradient Dark Theme</div>
+          <div class="hero-float-badge badge-2">⚡ yt-dlp Powered</div>
+          <div class="hero-float-badge badge-3">✅ Auto-Update</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       FEATURES
+  ═══════════════════════════════════════════════════════ -->
+  <section id="features" aria-label="Features">
+    <div class="section-header">
+      <div class="section-tag reveal">Why Seal Plus?</div>
+      <h2 class="section-title reveal delay-1">
+        Everything You Need,<br /><span class="grad-text">Nothing You Don't</span>
+      </h2>
+      <p class="section-sub reveal delay-2">
+        Built on the solid foundation of Seal with exclusive premium enhancements
+        and cutting-edge Android technologies.
+      </p>
+    </div>
+
+    <div class="features-grid">
+
+      <article class="glass-card feature-card reveal">
+        <div class="feature-icon purple" aria-hidden="true">🎨</div>
+        <h3 class="feature-title">Exclusive Gradient Dark Theme</h3>
+        <p class="feature-desc">
+          Premium glassmorphism UI with vibrant gradient accents. Material Design 3
+          implementation for a truly modern visual experience unique to Seal Plus.
+        </p>
+      </article>
+
+      <article class="glass-card feature-card reveal delay-1">
+        <div class="feature-icon blue" aria-hidden="true">⚡</div>
+        <h3 class="feature-title">Auto-Update System</h3>
+        <p class="feature-desc">
+          Seamless in-app updates directly from the release page. Never miss
+          a new version — update with a single tap without visiting GitHub.
+        </p>
+      </article>
+
+      <article class="glass-card feature-card reveal delay-2">
+        <div class="feature-icon cyan" aria-hidden="true">🌍</div>
+        <h3 class="feature-title">1000+ Supported Sites</h3>
+        <p class="feature-desc">
+          Powered by the latest yt-dlp engine, Seal Plus supports downloading
+          from YouTube, Vimeo, Twitter, TikTok, Reddit, and thousands more.
+        </p>
+      </article>
+
+      <article class="glass-card feature-card reveal delay-1">
+        <div class="feature-icon pink" aria-hidden="true">🚀</div>
+        <h3 class="feature-title">Performance Optimized</h3>
+        <p class="feature-desc">
+          Hardware-accelerated animations, ultra-fast downloads with speed
+          optimization, and advanced aria2c multi-threaded download support.
+        </p>
+      </article>
+
+      <article class="glass-card feature-card reveal delay-2">
+        <div class="feature-icon green" aria-hidden="true">💎</div>
+        <h3 class="feature-title">Modern Architecture</h3>
+        <p class="feature-desc">
+          Built with Android SDK 36, Kotlin 2.0, and Jetpack Compose.
+          Continuously maintained with the latest yt-dlp releases for
+          maximum compatibility.
+        </p>
+      </article>
+
+      <article class="glass-card feature-card reveal delay-3">
+        <div class="feature-icon orange" aria-hidden="true">🔒</div>
+        <h3 class="feature-title">Privacy First</h3>
+        <p class="feature-desc">
+          No account required. No personal data collected. All downloads and
+          processing happen locally on your device. Zero telemetry, 100%
+          transparent open-source code.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       SCREENSHOTS
+  ═══════════════════════════════════════════════════════ -->
+  <section id="screenshots" aria-label="App screenshots">
+    <div class="section-header">
+      <div class="section-tag reveal">Preview</div>
+      <h2 class="section-title reveal delay-1">
+        See It in <span class="grad-text">Action</span>
+      </h2>
+      <p class="section-sub reveal delay-2">
+        Explore the premium glassmorphism UI, gradient dark theme, and
+        powerful download features — all on your Android device.
+      </p>
+    </div>
+
+    <!-- Slider -->
+    <div class="ss-root reveal" role="region" aria-label="App screenshots slider">
+
+      <!-- Prev arrow -->
+      <button class="ss-arrow ss-prev" aria-label="Previous screenshot" onclick="ssSlider.prev()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+      </button>
+
+      <!-- Track wrapper -->
+      <div class="ss-viewport" aria-live="polite">
+        <div class="ss-track" id="ssTrack">
+
+          <div class="ss-slide" data-index="0">
+            <div class="ss-phone-frame">
+              <div class="ss-phone-screen">
+                <img src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg"
+                  alt="Seal Plus home screen — download manager" loading="lazy" />
+              </div>
+            </div>
+            <p class="ss-caption">Home &amp; Download</p>
+          </div>
+
+          <div class="ss-slide" data-index="1">
+            <div class="ss-phone-frame">
+              <div class="ss-phone-screen">
+                <img src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg"
+                  alt="Seal Plus gradient dark theme" loading="lazy" />
+              </div>
+            </div>
+            <p class="ss-caption">Gradient Dark Theme</p>
+          </div>
+
+          <div class="ss-slide" data-index="2">
+            <div class="ss-phone-frame">
+              <div class="ss-phone-screen">
+                <img src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg"
+                  alt="Seal Plus format selection" loading="lazy" />
+              </div>
+            </div>
+            <p class="ss-caption">Format Selection</p>
+          </div>
+
+          <div class="ss-slide" data-index="3">
+            <div class="ss-phone-frame">
+              <div class="ss-phone-screen">
+                <img src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg"
+                  alt="Seal Plus download history" loading="lazy" />
+              </div>
+            </div>
+            <p class="ss-caption">Download History</p>
+          </div>
+
+          <div class="ss-slide" data-index="4">
+            <div class="ss-phone-frame">
+              <div class="ss-phone-screen">
+                <img src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg"
+                  alt="Seal Plus settings" loading="lazy" />
+              </div>
+            </div>
+            <p class="ss-caption">Settings</p>
+          </div>
+
+          <div class="ss-slide" data-index="5">
+            <div class="ss-phone-frame">
+              <div class="ss-phone-screen">
+                <img src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg"
+                  alt="Seal Plus playlist download" loading="lazy" />
+              </div>
+            </div>
+            <p class="ss-caption">Playlist Download</p>
+          </div>
+
+          <div class="ss-slide" data-index="6">
+            <div class="ss-phone-frame">
+              <div class="ss-phone-screen">
+                <img src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg"
+                  alt="Seal Plus audio extraction" loading="lazy" />
+              </div>
+            </div>
+            <p class="ss-caption">Audio Extraction</p>
+          </div>
+
+          <div class="ss-slide" data-index="7">
+            <div class="ss-phone-frame">
+              <div class="ss-phone-screen">
+                <img src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/8.jpg"
+                  alt="Seal Plus download progress" loading="lazy" />
+              </div>
+            </div>
+            <p class="ss-caption">Live Progress</p>
+          </div>
+
+          <div class="ss-slide" data-index="8">
+            <div class="ss-phone-frame">
+              <div class="ss-phone-screen">
+                <img src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/phoneScreenshots/9.jpg"
+                  alt="Seal Plus custom commands" loading="lazy" />
+              </div>
+            </div>
+            <p class="ss-caption">Custom Commands</p>
+          </div>
+
+        </div><!-- /ss-track -->
+      </div><!-- /ss-viewport -->
+
+      <!-- Next arrow -->
+      <button class="ss-arrow ss-next" aria-label="Next screenshot" onclick="ssSlider.next()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"/>
+        </svg>
+      </button>
+
+      <!-- Dots -->
+      <div class="ss-dots" role="tablist" aria-label="Go to screenshot" id="ssDots"></div>
+
+    </div><!-- /ss-root -->
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       RELEASES
+  ═══════════════════════════════════════════════════════ -->
+  <section id="releases" aria-label="Application releases">
+    <div class="section-header">
+      <div class="section-tag reveal">Downloads</div>
+      <h2 class="section-title reveal delay-1">
+        Latest <span class="grad-text">Releases</span>
+      </h2>
+      <p class="section-sub reveal delay-2">
+        All releases fetched live from GitHub. Download the universal APK
+        or pick your device's architecture for a smaller install size.
+      </p>
+    </div>
+
+    <div class="releases-controls reveal">
+      <p class="releases-info">Loading releases&hellip;</p>
+      <button class="btn-refresh" aria-label="Refresh releases list">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <polyline points="23 4 23 10 17 10"/>
+          <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+        </svg>
+        Refresh
+      </button>
+    </div>
+
+    <div class="releases-list" aria-live="polite" aria-label="Releases list">
+      <!-- Dynamically populated by main.js -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════════════════════ -->
+  <section id="about" aria-label="About Seal Plus">
+    <div class="about-inner">
+
+      <div class="about-content">
+        <div class="section-tag reveal">About</div>
+        <h2 class="section-title reveal delay-1">
+          Built with <span class="grad-text">Passion</span><br />
+          for Power Users
+        </h2>
+        <p class="section-sub reveal delay-2">
+          Seal Plus is maintained by Mahesh Technicals, building on the
+          excellent foundation of Seal by JunkFood02 with exclusive premium
+          features not found anywhere else.
+        </p>
+
+        <ul class="about-list reveal delay-2">
+          <li>Premium gradient glassmorphism UI — exclusive to Seal Plus</li>
+          <li>Actively maintained with frequent updates and yt-dlp upgrades</li>
+          <li>Supports Android API 24 (Nougat) and higher</li>
+          <li>Multiple architecture APKs for minimal install size</li>
+          <li>Full multi-language support across 15+ languages</li>
+          <li>100% free, open source under GPL-3.0 license</li>
+        </ul>
+
+        <div class="about-links reveal delay-3">
+          <a href="https://github.com/MaheshTechnicals/Sealplus"
+             class="btn btn-primary"
+             target="_blank" rel="noopener noreferrer">
+            View on GitHub
+          </a>
+          <button class="btn btn-secondary" data-sponsor-modal>
+            ❤️ Sponsor
+          </button>
+        </div>
+      </div>
+
+      <div class="about-visual reveal-right delay-2" aria-hidden="true">
+        <div class="glass-card tech-chip">
+          <span class="chip-icon">🤖</span>
+          <div>
+            <div class="tech-chip-label">Android SDK 36</div>
+            <div class="tech-chip-desc">Targets latest Android</div>
+          </div>
+        </div>
+        <div class="glass-card tech-chip">
+          <span class="chip-icon">⚙️</span>
+          <div>
+            <div class="tech-chip-label">Kotlin 2.0</div>
+            <div class="tech-chip-desc">Modern language features</div>
+          </div>
+        </div>
+        <div class="glass-card tech-chip">
+          <span class="chip-icon">🎨</span>
+          <div>
+            <div class="tech-chip-label">Jetpack Compose</div>
+            <div class="tech-chip-desc">Declarative, reactive UI</div>
+          </div>
+        </div>
+        <div class="glass-card tech-chip">
+          <span class="chip-icon">📥</span>
+          <div>
+            <div class="tech-chip-label">yt-dlp</div>
+            <div class="tech-chip-desc">1000+ site support</div>
+          </div>
+        </div>
+        <div class="glass-card tech-chip">
+          <span class="chip-icon">🚀</span>
+          <div>
+            <div class="tech-chip-label">aria2c</div>
+            <div class="tech-chip-desc">Multi-thread downloads</div>
+          </div>
+        </div>
+        <div class="glass-card tech-chip">
+          <span class="chip-icon">🔄</span>
+          <div>
+            <div class="tech-chip-label">Auto-Update</div>
+            <div class="tech-chip-desc">In-app release checks</div>
+          </div>
+        </div>
+        <div class="glass-card tech-chip">
+          <span class="chip-icon">🌙</span>
+          <div>
+            <div class="tech-chip-label">Material Design 3</div>
+            <div class="tech-chip-desc">Dynamic theming &amp; Monet</div>
+          </div>
+        </div>
+        <div class="glass-card tech-chip">
+          <span class="chip-icon">🌍</span>
+          <div>
+            <div class="tech-chip-label">15+ Languages</div>
+            <div class="tech-chip-desc">Community localized</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       SPONSOR STRIP
+  ═══════════════════════════════════════════════════════ -->
+  <section id="sponsor-strip" aria-label="Sponsors">
+    <div class="section-header">
+      <div class="section-tag reveal">Sponsors</div>
+      <h2 class="section-title reveal delay-1">
+        Our Amazing <span class="grad-text">Sponsors</span>
+      </h2>
+      <p class="section-sub reveal delay-2">
+        Thank you to the incredible people who support Seal Plus development ❤️
+      </p>
+    </div>
+
+    <div class="sponsors-grid reveal delay-1" id="sponsors-strip-list" aria-label="Sponsor list">
+      <!-- Dynamically populated from sponsors.json -->
+    </div>
+
+    <div class="sponsors-actions reveal delay-2">
+      <button class="btn btn-secondary" id="sponsors-view-all" style="display:none;" aria-label="View all sponsors">
+        View All Sponsors
+      </button>
+      <button class="btn btn-primary" data-sponsor-modal aria-label="Support Seal Plus development">
+        ❤️ Become a Sponsor
+      </button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <a href="#hero" class="nav-brand" aria-label="Back to top">
+          <img
+            src="https://raw.githubusercontent.com/MaheshTechnicals/Sealplus/main/fastlane/metadata/android/en-US/images/icon.png"
+            alt="Seal Plus icon" width="38" height="38" loading="lazy"
+          />
+          <span>Seal Plus</span>
+        </a>
+        <p>
+          A powerful, premium video &amp; audio downloader for Android.
+          Built with ❤️ by Mahesh Technicals.
+        </p>
+        <div class="footer-social" aria-label="Social links">
+          <a class="social-btn"
+             href="https://github.com/MaheshTechnicals/Sealplus"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="Seal Plus on GitHub" title="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+          </a>
+          <a class="social-btn"
+             href="https://github.com/sponsors/MaheshTechnicals"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="Sponsor on GitHub" title="GitHub Sponsors">
+            ❤️
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-title">App</p>
+        <ul class="footer-links" role="list">
+          <li><a href="#releases">Latest Release</a></li>
+          <li><a href="https://github.com/MaheshTechnicals/Sealplus/releases" target="_blank" rel="noopener">All Releases</a></li>
+          <li><a href="https://github.com/MaheshTechnicals/Sealplus/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a></li>
+          <li><a href="https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md" target="_blank" rel="noopener">Supported Sites</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-title">Community</p>
+        <ul class="footer-links" role="list">
+          <li><a href="https://github.com/MaheshTechnicals/Sealplus/issues" target="_blank" rel="noopener">Report Issue</a></li>
+          <li><a href="https://github.com/MaheshTechnicals/Sealplus/discussions" target="_blank" rel="noopener">Discussions</a></li>
+          <li><a href="https://github.com/MaheshTechnicals/Sealplus/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contributing</a></li>
+          <li><a href="https://github.com/sponsors/MaheshTechnicals" target="_blank" rel="noopener">Sponsors</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-title">Legal</p>
+        <ul class="footer-links" role="list">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="https://github.com/MaheshTechnicals/Sealplus/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0 License</a></li>
+          <li><a href="https://github.com/MaheshTechnicals/Sealplus/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">Code of Conduct</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        &copy; 2026 <a href="https://github.com/MaheshTechnicals" target="_blank" rel="noopener">Mahesh Technicals</a>.
+        All rights reserved. Licensed under
+        <a href="https://github.com/MaheshTechnicals/Sealplus/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a>.
+      </p>
+      <p>
+        Based on <a href="https://github.com/JunkFood02/Seal" target="_blank" rel="noopener">Seal</a>
+        by <a href="https://github.com/JunkFood02" target="_blank" rel="noopener">JunkFood02</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
+       SPONSOR MODAL
+  ═══════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
+    <div class="modal-box">
+      <button class="modal-close modal-close-x" aria-label="Close sponsor dialog">&times;</button>
+
+      <span class="modal-icon" aria-hidden="true">❤️</span>
+      <h2 class="modal-title" id="modal-title">Support Seal Plus</h2>
+      <p class="modal-desc" id="modal-desc">
+        Seal Plus is developed and maintained entirely for free. If you find
+        it useful, please consider supporting the project — your sponsorship
+        helps keep development active and the updates coming!
+      </p>
+
+      <div class="modal-sponsors-grid" id="sponsors-modal-list" aria-label="Current sponsors">
+        <!-- Dynamically populated from sponsors.json -->
+      </div>
+
+      <div class="modal-actions">
+        <a href="https://github.com/sponsors/MaheshTechnicals"
+           class="btn btn-primary"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Sponsor on GitHub Sponsors">
+          ❤️ Sponsor on GitHub
+        </a>
+        <button class="btn btn-secondary modal-close" aria-label="Maybe later">
+          Maybe Later
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Scripts ─────────────────────────────────────────── -->
+  <script src="site/assets/js/main.js" defer></script>
+
+</body>
+</html>
